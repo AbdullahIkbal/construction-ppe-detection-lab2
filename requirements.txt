@@ -1,0 +1,7 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.8.0+cpu
+torchvision==0.23.0+cpu
+streamlit
+ultralytics-opencv-headless==8.4.231
+Pillow
+pandas
